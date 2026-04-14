@@ -119,10 +119,14 @@ export default async function handler(req, res) {
     const sub = subRes.data || {};
     const usage = usageRes.data || {};
 
+    /** 分组倍率为 0.1：上游额度/用量均被缩小，展示前统一乘以 10 还原真实美元。 */
+    const GROUP_MULTIPLIER_SCALE = 10;
+
     const hard_limit_usd =
       typeof sub.hard_limit_usd === 'number' && !Number.isNaN(sub.hard_limit_usd)
-        ? sub.hard_limit_usd
+        ? sub.hard_limit_usd * GROUP_MULTIPLIER_SCALE
         : null;
+
 
     /** 订阅接口 `access_until`：秒级 Unix 时间戳；透传至前端（兼容字符串）。 */
     let access_until = 0;
@@ -145,7 +149,7 @@ export default async function handler(req, res) {
 
     const round2 = (n) => Math.round(Number(n) * 100) / 100;
     const used_usd =
-      total_usage_raw !== null ? round2(Number(total_usage_raw) / 10) : null;
+      total_usage_raw !== null ? round2(Number(total_usage_raw) / 100 * GROUP_MULTIPLIER_SCALE) : null;
 
     /** `hard_limit_usd` 极大值表示系统「不限量」占位；日限额套餐不在此展示比例与剩余。 */
     const FIXED_QUOTA_LIMIT = 999999;

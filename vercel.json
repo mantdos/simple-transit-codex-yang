@@ -13,6 +13,10 @@
       "destination": "/openclaw.html"
     },
     {
+      "source": "/claude-code",
+      "destination": "/claude-code.html"
+    },
+    {
       "source": "/usage",
       "destination": "/usage.html"
     }

@@ -103,7 +103,7 @@
                   <path d="M16 9l3 3-3 3" />
                   <path d="M14 5l-4 14" />
                 </svg>
-                Claude code 教程
+                Codex & Open Code 教程
               </a>
               <a href="/openclaw" class="nav-link-active nav-link inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium transition" aria-current="page">
                 <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -113,7 +113,16 @@
                   <path d="M21 10.5V8a2 2 0 0 0-2-2h-2.5" />
                   <path d="M8.5 8.5h7v7h-7z" />
                 </svg>
-                OpenClaw 教程
+                OpenClaw 配置
+              </a>
+              <a href="/claude-code" class="nav-link inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium transition">
+                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 8h8"></path>
+                  <path d="M8 12h8"></path>
+                  <path d="M8 16h5"></path>
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                </svg>
+                Claude Code 配置
               </a>
               <a href="/usage" class="nav-link inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-medium transition">
                 <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -153,16 +162,15 @@
           <article class="tab-panel glass rounded-2xl p-6 prose prose-invert max-w-none active" data-tab-panel="guide" aria-hidden="false">
             <h2>自定义 Provider 配置</h2>
             <p>
-              在 OpenClaw 或
+              通过
               <a
-                href="https://github.com/farion1231/cc-switch/releases"
+                href="https://ucngkdwd50uz.feishu.cn/wiki/S6MAwoZCDinuNDkqTPXcj5kZnOA"
                 target="_blank"
                 rel="noopener"
                 class="text-[#ea4c89] hover:text-[#f082ac] hover:underline underline-offset-4 transition-colors"
-                >cc-switch</a
+                >cc-switch(点击查看下载与使用指南)</a
               >
-              中，您可以添加自定义的模型提供商。请参考以下 JSON 配置，将其中的
-              <code>apiKey</code> 替换为您在控制台获取的专属 Token。
+              ，您可以为OpenClaw添加自定义的模型提供商。请参考以下 JSON 配置，将其中的 <code>apiKey</code> 替换为您在控制台获取的专属 Token。
             </p>
             <div class="not-prose mt-5 grid gap-4 md:grid-cols-2">
               <div>
@@ -174,30 +182,31 @@
                   class="w-full rounded-2xl border border-slate-700/60 bg-slate-900/60 p-3.5 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition-colors focus:border-[#ea4c89]"
                 />
               </div>
-              <div class="relative">
+              <div>
                 <label for="modelDropdownBtn" class="mb-2 block text-sm font-medium text-slate-200">模型选择</label>
-                <button
-                  id="modelDropdownBtn"
-                  type="button"
-                  class="flex w-full items-center justify-between rounded-2xl border border-slate-700/60 bg-slate-900/60 p-3.5 text-left text-sm text-slate-100 outline-none transition-colors hover:border-slate-500/70 focus:border-[#ea4c89]"
-                  aria-haspopup="listbox"
-                  aria-expanded="false"
-                >
-                  <span id="selectedModelText">claude-sonnet-4.6</span>
-                  <svg id="modelChevron" class="h-4 w-4 text-slate-300 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="m5 7 5 5 5-5" />
-                  </svg>
-                </button>
-                <div
-                  id="modelDropdownList"
-                  class="glass absolute z-30 mt-2 hidden w-full rounded-2xl p-2 shadow-[0_20px_40px_rgba(2,6,23,0.4)]"
-                  role="listbox"
-                >
-                  <button type="button" class="model-option w-full rounded-xl px-3 py-2.5 text-left text-sm text-slate-200 transition hover:bg-white/10 hover:text-white" data-model="claude-opus-4-6">claude-opus-4-6</button>
-                  <button type="button" class="model-option w-full rounded-xl px-3 py-2.5 text-left text-sm text-slate-200 transition hover:bg-white/10 hover:text-white" data-model="claude-opus-4-6-thinking">claude-opus-4-6-thinking</button>
-                  <button type="button" class="model-option w-full rounded-xl bg-white/10 px-3 py-2.5 text-left text-sm text-white transition hover:bg-white/15" data-model="claude-sonnet-4.6">claude-sonnet-4.6</button>
-                  <button type="button" class="model-option w-full rounded-xl px-3 py-2.5 text-left text-sm text-slate-200 transition hover:bg-white/10 hover:text-white" data-model="claude-sonnet-4-6-thinking">claude-sonnet-4-6-thinking</button>
-                  <button type="button" class="model-option w-full rounded-xl px-3 py-2.5 text-left text-sm text-slate-200 transition hover:bg-white/10 hover:text-white" data-model="claude-haiku-4.5">claude-haiku-4.5</button>
+                <div class="relative">
+                  <button
+                    id="modelDropdownBtn"
+                    type="button"
+                    class="flex w-full items-center justify-between rounded-2xl border border-slate-700/60 bg-slate-900/60 p-3.5 text-left text-sm text-slate-100 outline-none transition-colors hover:border-slate-500/70 focus:border-[#ea4c89]"
+                    aria-haspopup="listbox"
+                    aria-expanded="false"
+                  >
+                    <span id="selectedModelText">gpt-5.4</span>
+                    <svg id="modelChevron" class="h-4 w-4 text-slate-300 transition-transform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="m5 7 5 5 5-5" />
+                    </svg>
+                  </button>
+                  <div
+                    id="modelDropdownList"
+                    class="absolute left-0 top-full z-10 mt-2 hidden w-full overflow-hidden rounded-xl border border-slate-700/60 bg-slate-800 shadow-lg"
+                    role="listbox"
+                  >
+                    <button type="button" role="option" class="model-option w-full px-4 py-2.5 text-left text-sm text-slate-100 transition-colors hover:bg-slate-700/50" data-model="gpt-5.4">gpt-5.4</button>
+                    <button type="button" role="option" class="model-option w-full px-4 py-2.5 text-left text-sm text-slate-100 transition-colors hover:bg-slate-700/50" data-model="gpt-5.3-codex">gpt-5.3-codex</button>
+                    <button type="button" role="option" class="model-option w-full px-4 py-2.5 text-left text-sm text-slate-100 transition-colors hover:bg-slate-700/50" data-model="gpt-5.2-codex">gpt-5.2-codex</button>
+                    <button type="button" role="option" class="model-option w-full px-4 py-2.5 text-left text-sm text-slate-100 transition-colors hover:bg-slate-700/50" data-model="gpt-5.2">gpt-5.2</button>
+                  </div>
                 </div>
               </div>
             </div>
@@ -214,9 +223,9 @@
                 <span id="copyBtnText">复制代码</span>
               </button>
               <pre class="rounded-2xl border border-slate-700/50 p-6"><code id="jsonConfigCode" class="language-json">{
-  "api": "anthropic-messages",
+  "api": "openai-completions",
   "apiKey": "sk-您的专属Token",
-  "baseUrl": "https://codex.jc-space.cloud",
+  "baseUrl": "https://codex.jc-space.cloud/v1",
   "models": [
     {
       "contextWindow": 200000,
@@ -226,13 +235,12 @@
         "input": 3,
         "output": 15
       },
-      "id": "claude-sonnet-4.6",
+      "id": "gpt-5.4",
       "input": [
         "text"
       ],
-      "maxTokens": 8192,
-      "name": "claude-sonnet-4.6",
-      "reasoning": false
+      "maxTokens": 32000,
+      "name": "gpt-5.4"
     }
   ]
 }</code></pre>
@@ -242,14 +250,13 @@
           <article class="tab-panel glass rounded-2xl p-6 prose prose-invert max-w-none" data-tab-panel="models" aria-hidden="true">
             <h2>平台当前支持的模型标识 (Model ID)</h2>
             <p>
-              在配置上述 JSON 时，您可以将 <code>id</code> 和 <code>name</code> 替换为以下任意一个我们全量支持的最新 Claude 模型：
+              在配置上述 JSON 时，您可以将 <code>id</code> 和 <code>name</code> 替换为以下任意一个我们全量支持的最新 Codex 模型：
             </p>
             <div class="not-prose mt-5 grid gap-3 sm:grid-cols-2">
-              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">claude-opus-4-6</div>
-              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">claude-opus-4-6-thinking</div>
-              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">claude-sonnet-4.6</div>
-              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">claude-sonnet-4-6-thinking</div>
-              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">claude-haiku-4.5</div>
+              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">gpt-5.4</div>
+              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">gpt-5.3-codex</div>
+              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">gpt-5.2-codex</div>
+              <div class="rounded-xl border border-slate-700/80 bg-slate-900/40 px-4 py-3 font-mono text-sm text-slate-100 transition-all duration-300 hover:-translate-y-1 hover:border-[#ea4c89]/50 hover:bg-slate-800/60 hover:shadow-[0_0_15px_rgba(234,76,137,0.15)] cursor-default">gpt-5.2</div>
             </div>
           </article>
         </div>
@@ -273,8 +280,9 @@
               <h4 class="text-sm font-semibold text-white">快速导航</h4>
               <div class="mt-4 space-y-2 text-sm">
                 <a href="/" class="block text-slate-300 hover:text-white">首页</a>
-                <a href="/tutorial" class="block text-slate-300 hover:text-white">Claude code 教程</a>
-                <a href="/openclaw" class="block text-slate-300 hover:text-white">OpenClaw 教程</a>
+                <a href="/tutorial" class="block text-slate-300 hover:text-white">Codex & Open Code 教程</a>
+                <a href="/openclaw" class="block text-slate-300 hover:text-white">OpenClaw 配置</a>
+                <a href="/claude-code" class="block text-slate-300 hover:text-white">Claude Code 配置</a>
                 <a href="/usage" class="block text-slate-300 hover:text-white">消费查询</a>
               </div>
             </div>
@@ -338,19 +346,19 @@
         var copyBtnIcon = document.getElementById("copyBtnIcon");
         var copyBtnText = document.getElementById("copyBtnText");
         var copyToast = document.getElementById("copyToast");
-        var selectedModel = "claude-sonnet-4.6";
+        var selectedModel = "gpt-5.4";
         var toastTimer = null;
         var copyBtnTimer = null;
         var copyDefaultIcon = '<rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>';
         var copySuccessIcon = '<path d="m20 6-11 11-5-5"></path>';
 
-        function renderConfigJson() {
+        function updateConfig() {
           if (!jsonCode) return;
           var token = tokenInput ? tokenInput.value.trim() : "";
           var payload = {
-            api: "anthropic-messages",
+            api: "openai-completions",
             apiKey: token || "sk-您的专属Token",
-            baseUrl: "https://codex.jc-space.cloud",
+            baseUrl: "https://codex.jc-space.cloud/v1",
             models: [
               {
                 contextWindow: 200000,
@@ -362,9 +370,8 @@
                 },
                 id: selectedModel,
                 input: ["text"],
-                maxTokens: 8192,
+                maxTokens: 32000,
                 name: selectedModel,
-                reasoning: false,
               },
             ],
           };
@@ -378,16 +385,21 @@
           if (modelChevron) modelChevron.classList.toggle("rotate-180", open);
         }
 
-        function selectModel(model) {
-          selectedModel = model;
+        function syncModelOptionState(model) {
           if (selectedModelText) selectedModelText.textContent = model;
           modelOptions.forEach(function (option) {
             var active = option.dataset.model === model;
-            option.classList.toggle("bg-white/10", active);
+            option.classList.toggle("bg-slate-700/50", active);
             option.classList.toggle("text-white", active);
-            option.classList.toggle("text-slate-200", !active);
+            option.classList.toggle("font-medium", active);
+            option.setAttribute("aria-selected", active ? "true" : "false");
           });
-          renderConfigJson();
+        }
+
+        function selectModel(model) {
+          selectedModel = model || "gpt-5.4";
+          syncModelOptionState(selectedModel);
+          updateConfig();
         }
 
         function showCopyToast() {
@@ -426,17 +438,17 @@
           }
         }
 
-        if (tokenInput) tokenInput.addEventListener("input", renderConfigJson);
+        if (tokenInput) tokenInput.addEventListener("input", updateConfig);
         if (modelDropdownBtn && modelDropdownList) {
           modelDropdownBtn.addEventListener("click", function (e) {
             e.stopPropagation();
-            var willOpen = modelDropdownList.classList.contains("hidden");
-            setDropdownOpen(willOpen);
+            setDropdownOpen(modelDropdownList.classList.contains("hidden"));
           });
         }
         modelOptions.forEach(function (option) {
-          option.addEventListener("click", function () {
-            selectModel(option.dataset.model || "claude-sonnet-4.6");
+          option.addEventListener("click", function (e) {
+            e.stopPropagation();
+            selectModel(option.dataset.model || "gpt-5.4");
             setDropdownOpen(false);
           });
         });
@@ -459,8 +471,8 @@
           });
         }
 
-        selectModel("claude-sonnet-4.6");
-        renderConfigJson();
+        syncModelOptionState(selectedModel);
+        updateConfig();
         setActive("guide");
       })();
     </script>
